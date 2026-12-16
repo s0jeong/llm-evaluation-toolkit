@@ -1,0 +1,43 @@
+# LLM Evaluation Toolkit example configuration.
+base:
+  model: Qwen/Qwen3.5-2B
+  endpoint: http://127.0.0.1:8110/v1/chat/completions
+
+strong:
+  model: Qwen/Qwen3.5-9B
+  endpoint: http://127.0.0.1:8111/v1/chat/completions
+
+data:
+  profile: Test
+  population: Test
+  graph_count: 104
+  provenance: provenance/test_104.json
+
+method:
+  receptive_batch_size: 10
+  max_strong_calls: 3
+  judgment_agreement: all_required_fields_exact
+
+generation:
+  temperature: 0.0
+  seed: 0
+  # Historical output-token budgeting: floor(n * criterion budget * 1.4) + 400.
+  per_target_max:
+    node_precision: 127.20
+    node_recall: 78.20
+    edge_precision: 118.20
+    edge_recall: 77.20
+  token_headroom_multiplier: 1.4
+  token_fixed_headroom: 400
+  timeout_seconds: 900
+  max_retries: 0
+  retry_backoff_seconds: 1.0
+
+serving:
+  prefix_caching: true
+  dtype: bfloat16
+  tensor_parallel_size: 1
+  max_model_len: 65536
+  max_num_batched_tokens: 2048
+  max_num_seqs: 16
+

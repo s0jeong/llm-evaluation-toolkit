@@ -1,0 +1,38 @@
+
+{
+  "profile_name": "Test",
+  "population_name": "Final Test",
+  "population_size": 104,
+  "master_population_size": 292,
+  "split_name": "final_test",
+  "split_definition": "Predefined Final Test split of the ReCITE dataset, consisting of 104 graphs selected from the full collection of 292 graphs.",
+  "selected_sample_ids": [
+    58, 60, 64, 67, 69, 71, 75, 77, 79, 81, 83, 85, 89, 91, 94, 97,
+    100, 102, 106, 108, 110, 114, 116, 118, 120, 123, 126, 130, 133, 136,
+    138, 140, 142, 144, 148, 150, 152, 155, 157, 159, 161, 163, 165, 167,
+    169, 172, 175, 177, 180, 182, 184, 186, 188, 191, 193, 196, 198, 201,
+    204, 206, 208, 210, 212, 214, 216, 218, 220, 222, 224, 226, 228, 230,
+    232, 234, 236, 238, 240, 242, 244, 246, 248, 250, 252, 254, 256, 258,
+    260, 262, 264, 266, 268, 270, 272, 274, 276, 278, 280, 282, 284, 286,
+    288, 290, 292, 294
+  ],
+  "expected_target_population": {
+    "graph_count": 104,
+    "total_targets": 12031,
+    "criterion_target_counts": {
+      "node_precision": 2486,
+      "node_recall": 2558,
+      "edge_precision": 3083,
+      "edge_recall": 3904
+    }
+  },
+  "input_validation_requirements": {
+    "expected_graph_count": 104,
+    "expected_target_count": 12031,
+    "required_graph_ids": "selected_sample_ids",
+    "duplicate_target_ids_allowed": false,
+    "unexpected_graph_ids_allowed": false,
+    "missing_graph_ids_allowed": false,
+    "criterion_mismatch_allowed": false
+  }
+}
